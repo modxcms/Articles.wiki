@@ -23,4 +23,4 @@ This is the current milestone. It consists of wrapping up version 1.x with bug f
 When we look at what we can do given breaking changes we see that in 1.x Articles deviated too far from it's ancestor, Resources. One of the biggest complaints comes from people expecting the same functionality they are used to working with normal Resources. There is no core support for Categories or shared tags. In [#35](../issues/35) we are discussing how to re-imaging blogging in MODX keeping in mind the creative freedom people are used to working with.
 
 ####2.0
- * Full rewrite being discussed in [#35](../issues/35)
+ * Full rewrite or abandonment being discussed in [#35](../issues/35)
